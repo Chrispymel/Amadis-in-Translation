@@ -222,68 +222,100 @@
                </s>
                
                <s>
-                  <anchor ana="start" corresp="#M5_p1_c60"/>another from the shoulder to the ribs<anchor ana="end"/>.
+                  <anchor ana="start" corresp="#M5_p2_c60"/>another from the shoulder to the ribs<anchor ana="end"/>.
                </s>
                
                <s>
-                  <anchor ana="start" corresp="#M5_p1_c61"/>seeing this, their comrades fled<anchor ana="end"/>.
+                  <anchor ana="start" corresp="#M5_p2_c61"/>seeing this, their comrades fled<anchor ana="end"/>.
                </s>
                
                <s>
-                  <anchor ana="start" corresp="#M5_p1_c62"/><anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p2_c62"/><anchor ana="end"/>
                </s>
                
                <s>
-                  <anchor ana="start" corresp="#M5_p1_c63"/><anchor ana="end"/>
-               </s>
-               
-               <s>
-                  <milestone unit="said" ana="start" resp="#Amadis"/>
-                  <anchor ana="start" corresp="#M5_p1_c64"/>Now, Damsel, proceed, quoth he, and evil be to them that encourage such villainy<anchor ana="end"/>.
-                  <milestone unit="said" ana="end"/>
-               </s>
-               <s>
-                  <anchor ana="start" corresp="#M5_p1_c65"/>But now as they went on, a great noise was heard in the castle<anchor ana="end"/>,
-               </s>
-               
-               <s>
-                  <milestone unit="said" ana="start" resp="#Damsel_Denmark"/>
-                  <anchor ana="start" corresp="#M5_p1_c66"/>and the Damsel told him to take his arms<anchor ana="end"/>.
-                  <milestone unit="said" ana="end"/>
+                  <anchor ana="start" corresp="#M5_p2_c63"/><anchor ana="end"/>
                </s>
                
                <s>
                   <milestone unit="said" ana="start" resp="#Amadis"/>
-                  <anchor ana="start" corresp="#M5_p1_c67"/>Fear not, <milestone unit="said" ana="intStart"/>said he<milestone unit="said" ana="intEnd"/>, where ladies are so evil entreated, there can be no men worth anything<anchor ana="end"/>.
+                  <anchor ana="start" corresp="#M5_p2_c64"/>Now, Damsel, proceed, quoth he, and evil be to them that encourage such villainy<anchor ana="end"/>.
+                  <milestone unit="said" ana="end"/>
+               </s>
+               <s>
+                  <anchor ana="start" corresp="#M5_p2_c65"/>But now as they went on, a great noise was heard in the castle<anchor ana="end"/>,
+               </s>
+               
+               <s>
+                  <milestone unit="said" ana="start" resp="#Damsel_Denmark"/>
+                  <anchor ana="start" corresp="#M5_p2_c66"/>and the Damsel told him to take his arms<anchor ana="end"/>.
+                  <milestone unit="said" ana="end"/>
+               </s>
+               
+               <s>
+                  <milestone unit="said" ana="start" resp="#Amadis"/>
+                  <anchor ana="start" corresp="#M5_p2_c67"/>Fear not, <milestone unit="said" ana="intStart"/>said he<milestone unit="said" ana="intEnd"/>, where ladies are so evil entreated, there can be no men worth anything<anchor ana="end"/>.
                   <milestone unit="said" ana="end"/>
                </s>
                
                <s>
                   <milestone unit="said" ana="start" resp="#Damsel_Denmark"/>
-                  <anchor ana="start" corresp="#M5_p1_c68"/>Sir, <milestone unit="said" ana="intStart"/>quoth she<milestone unit="said" ana="intEnd"/>, I dare not go on unless you take your arms<anchor ana="end"/>.
+                  <anchor ana="start" corresp="#M5_p2_c68"/>Sir, <milestone unit="said" ana="intStart"/>quoth she<milestone unit="said" ana="intEnd"/>, I dare not go on unless you take your arms<anchor ana="end"/>.
                   <milestone unit="said" ana="end"/>
                </s>
                
                <s>
-                  <anchor ana="start" corresp="#M5_p1_c69"/>So he took them, and proceeded<anchor ana="end"/>,
+                  <anchor ana="start" corresp="#M5_p2_c69"/>So he took them, and proceeded<anchor ana="end"/>,
                </s>
                
                <s>
-                  <anchor ana="start" corresp="#M5_p1_c70"/>through the gate of the castle, where they met a Squire lamenting aloud<anchor ana="end"/>,
+                  <anchor ana="start" corresp="#M5_p2_c70"/>through the gate of the castle, where they met a Squire lamenting aloud<anchor ana="end"/>,
                </s>
                
                <s>
                   <milestone unit="said" ana="start" resp="#anon"/>
-                  <anchor ana="start" corresp="#M5_p1_c71"/>Ah God, they are killing the best Knight in the world for not taking an oath which he cannot keep!<anchor ana="end"/>
+                  <anchor ana="start" corresp="#M5_p2_c71"/>Ah God, they are killing the best Knight in the world for not taking an oath which he cannot keep!<anchor ana="end"/>
                   <milestone unit="said" ana="end"/>
                </s>
                
                <s>
-                  <anchor ana="start" corresp="#M5_p1_c72"/>The Child of the Sea passed him, and saw King Perion beset by two Knights and ten Halberdiers, who had slain his horse, and now assailed him on all sides, crying, Swear or die<anchor ana="end"/>.
+                  <anchor ana="start" corresp="#M5_p2_c72"/>The Child of the Sea passed him, and saw King Perion beset by two Knights and ten Halberdiers, who had slain his horse, and now assailed him on all sides, crying, Swear or die<anchor ana="end"/>.
                </s>
-               <!--Stopped here, milestone 5-->
-
-Traitors! quoth the Child, you shall die for him. With that they called to the porter to shut the castle-gate; and half of them, leaving King Perion, fell upon the Knight. But soon had he slain the two Knights, and rode among the Halberdiers, scattering them, till, with the King's help, they were all slain, except some few who got upon the walls. 
+               <s><!-- 2026-12-05 ebb: Set an opening s tag here. -->
+                  <anchor ana="start" corresp="#M5_p2_c73"/>beset by two Knights and ten Halberdiers, who had slain his horse, and now assailed him on all sides
+               <anchor ana="end"/>,
+               
+               <anchor ana="start" corresp="#M5_p2_c74"/>crying,
+               <milestone unit="said" resp="#anon" ana="start"/>Swear or die<milestone unit="said" ana="end"/>
+               <anchor ana="end"/>.
+               </s>
+               <s></s>
+               <anchor ana="start" corresp="#M5_p2_c75"/>Traitors! quoth the
+               <persName ref="#Amadis">Child</persName>,
+               <anchor ana="end"/>
+               
+               <anchor ana="start" corresp="#M5_p2_c76"/>
+               <milestone unit="said" resp="#Amadis" ana="start"/>you shall die for him<milestone unit="said" ana="end"/>.
+               <anchor ana="end"/>
+               
+               <anchor ana="start" corresp="#M5_p2_c77"/>
+               <anchor ana="end"/>
+               
+               <anchor ana="start" corresp="#M5_p2_c78"/>
+               <anchor ana="end"/>
+               
+               <anchor ana="start" corresp="#M5_p2_c79"/>
+               <anchor ana="end"/>
+               
+               <anchor ana="start" corresp="#M5_p2_c80"/>
+               <anchor ana="end"/>
+               
+               <anchor ana="start" corresp="#M5_p2_c81"/>With that they called to the porter to shut the castle-gate
+               <anchor ana="end"/>;
+               
+               <anchor ana="start" corresp="#M5_p2_c82"/>and half of them, leaving King
+               <persName ref="#Perion">Perion</persName>, fell upon the Knight
+               <anchor ana="end"/>. But soon had he slain the two Knights, and rode among the Halberdiers, scattering them, till, with the King's help, they were all slain, except some few who got upon the walls. 
 
 But then the Child alighted and followed them, and some in their fear leapt down, two only fled into a chamber, where lay an old Knight, so aged that he could not rise, who cried out, From whom are ye flying, villains? —From a Knight, who hath
 PAGE 56
