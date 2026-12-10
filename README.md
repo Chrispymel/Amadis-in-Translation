@@ -51,3 +51,11 @@
 | Chapter 33 | 315-319 | 262-266 |
 | Chapter 34 | 320-331 | 267-278 |
 | Chapter 35 | 332-339 | 279-288 |
+
+---
+
+<a href="https://www.aihonestybadge.com" target="_blank" rel="noopener"><img src="https://www.aihonestybadge.com/badges/no-ai-small.svg" alt="No AI" height="20"></a>
+## AI Use Disclosure
+
+AI was and only used to correct errors and to correct coding that was incorrect or if it was less restrictive this was only
+used to connect the pieces of information and is very resourceful to the learning experience however it was **avoided whenever possible** when carrying out this project.

@@ -10,12 +10,16 @@
     <xsl:output method="xhtml" html-version="5" omit-xml-declaration="yes" 
         include-content-type="no" indent="yes"/>
     
-    <xsl:variable name="Montalvo" as="document-node()+" 
+    <!--<xsl:variable name="Montalvo" as="document-node()+" 
         select="collection('../XMLandSchemas/Montalvo/?select=*.xml')"/>
     
     <xsl:variable name="Southey" as="document-node()+" 
-        select="collection('../XMLandSchemas/Southey/?select=*.xml')"/>
+        select="collection('../XMLandSchemas/Southey/?select=*.xml')"/>-->
+    <xsl:variable name="Montalvo" as="document-node()" 
+        select="doc('../XMLandSchemas/Montalvo/Montalvo_Amadis_1547_5.xml')"/>
     
+    <xsl:variable name="Southey" as="document-node()" 
+        select="doc('../XMLandSchemas/Southey/Southey_Amadis_1803_6.xml')"/>
     <xsl:template match="/">
         <xsl:result-document href="../docs/rv/rv.html">
         <html>
