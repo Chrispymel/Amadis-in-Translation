@@ -127,7 +127,7 @@
                   <anchor ana="end"/>. </s>
                <s>
                   <anchor ana="start" corresp="#M6_p2_c48"/>Tell me, quoth the Child<anchor
-                     ana="end"/>, <anchor ana="start" corresp="#M6_p1_c49"/>
+                     ana="end"/>, <anchor ana="start" corresp="#M6_p2_c49"/>
                   <milestone unit="said" resp="#Amadis" ana="start"/>art thou the villain who forced
                   this Lady<milestone unit="said" ana="end"/>
                   <anchor ana="end"/>. </s>
@@ -135,7 +135,7 @@
                   <anchor ana="start" corresp="#M6_p2_c50"/>
                   <milestone unit="said" resp="#anon" ana="start"/>No<milestone unit="said"
                      ana="end"/>
-                  <anchor ana="end"/>, said he, <anchor ana="start" corresp="#M6_p1_c51"/>
+                  <anchor ana="end"/>, said he, <anchor ana="start" corresp="#M6_p2_c51"/>
                   <milestone unit="said" resp="#anon" ana="start"/>but if I were, what wouldst thou
                      then<milestone unit="said" ana="end"/>
                   <anchor ana="end"/>. </s>
@@ -149,18 +149,18 @@
                   <anchor ana="end"/>
                   <anchor ana="start" corresp="#M6_p2_c54"/>The Knight of the Castle then spurred
                   his horse and ran at him full speed<anchor ana="end"/>, <anchor ana="start"
-                     corresp="#M6_p1_c55"/>but the Child meeting him in full career<anchor ana="end"/>
+                     corresp="#M6_p2_c55"/>but the Child meeting him in full career<anchor ana="end"/>
                   <anchor ana="start" corresp="#M6_p2_c56"/>gave him such greeting, that shield nor
-                  breastplate availed<anchor ana="end"/>, <anchor ana="start" corresp="#M6_p1_c57"
+                  breastplate availed<anchor ana="end"/>, <anchor ana="start" corresp="#M6_p2_c57"
                   />for the lance went through his shoulder<anchor ana="end"/>
                   <anchor ana="start" corresp="#M6_p2_c58"/>and he fell down dead<anchor ana="end"
                   />. </s>
                <s>
                   <anchor ana="start" corresp="#M6_p2_c59"/>The Child drew out the lance and met the
-                  second Knight<anchor ana="end"/>. <anchor ana="start" corresp="#M6_p1_c60"/>
+                  second Knight<anchor ana="end"/>. <anchor ana="start" corresp="#M6_p2_c60"/>
                   <anchor ana="end"/>
                   <anchor ana="start" corresp="#M6_p2_c61"/>
-                  <anchor ana="end"/>. <anchor ana="start" corresp="#M6_p1_c62"/>
+                  <anchor ana="end"/>. <anchor ana="start" corresp="#M6_p2_c62"/>
                   <anchor ana="end"/>. </s>
                <s>
                   <anchor ana="start" corresp="#M6_p2_c63"/>so that he rent his helmet<anchor
@@ -171,7 +171,7 @@
                <s>
                   <anchor ana="start" corresp="#M6_p2_c66"/>He cried out for help<anchor ana="end"
                   />, <anchor ana="start" corresp="#M6_p2_c67"/>whereon three Halberdiers issued
-                     out<anchor ana="end"/>, <anchor ana="start" corresp="#M6_p1_c68"/>to whom he
+                     out<anchor ana="end"/>, <anchor ana="start" corresp="#M6_p2_c68"/>to whom he
                   said, <milestone unit="said" resp="#anon" ana="start"/>kill this traitor<milestone
                      unit="said" ana="end"/><anchor ana="end"/>. </s>
                <s>
@@ -180,11 +180,11 @@
                <s>
                   <anchor ana="start" corresp="#M6_p2_c70"/>but he lightly rose, and first he drove
                   his lance through the Knight<anchor ana="end"/>, <anchor ana="start"
-                     corresp="#M6_p1_c71"/>between the ear and neck<anchor ana="end"/>, <anchor
+                     corresp="#M6_p2_c71"/>between the ear and neck<anchor ana="end"/>, <anchor
                      ana="start" corresp="#M6_p2_c72"/>and he fell down<anchor ana="end"/>. </s>
                <s>
                   <anchor ana="start" corresp="#M6_p2_c73"/>then he bestirred himself against the
-                  other three<anchor ana="end"/>, <anchor ana="start" corresp="#M6_p1_c74"/>who
+                  other three<anchor ana="end"/>, <anchor ana="start" corresp="#M6_p2_c74"/>who
                   coming behind had wounded him in the shoulder<anchor ana="end"/>, <anchor
                      ana="start" corresp="#M6_p2_c75"/>so that he lost much blood<anchor ana="end"
                   />. <anchor ana="start" corresp="#M6_p2_c76"/>
@@ -244,12 +244,24 @@
                   <anchor ana="end"/>, quoth he, <anchor ana="start" corresp="#M6_p2_c97"/>in an
                   evil hour came he hither in thy company<anchor ana="end"/>, <anchor ana="start"
                      corresp="#M6_p2_c98"/>and he went in<anchor ana="end"/>
-                  <anchor ana="start" corresp="#M6_p2_c99"/>telling the Child<anchor ana="end"/>
+                  <anchor ana="start" corresp="#M6_p2_c99"/>telling the Child,
+                  <anchor ana="end"/>
                   <anchor ana="start" corresp="#M6_p2_c100"/>
-                  <milestone unit="said" resp="#anon" ana="start"/>to wait for him, for it was no
-                  use to fly<milestone unit="said" ana="end"/>
-                  <!--There is another aterisk * here, after Child, *--> 
-                  <anchor ana="end"/>. <anchor ana="start" corresp="#M6_p2_c101"/>
+                  <floatingText xml:id="M6_ft1">
+                     <body>
+                        <!-- Spanish floating text corresponding to the phrase in the English text - CRO -->
+                        <p>
+                           <seg xml:id="M6_p2_c100.1">Ay cavallero malandante</seg>
+                           <note resp="#Southey">The phrase is untranslatable. Erring Knight has something of the same play upon the phrase.</note>
+                        </p>
+                     </body>
+                  </floatingText>
+                  <seg xml:id="M6_p2_c100.2">
+                     <milestone unit="said" resp="#anon" ana="start"/>to wait for him, for it was no
+                     use to fly<milestone unit="said" ana="end"/>
+                  </seg>
+                  <anchor ana="end"/>
+                  <anchor ana="start" corresp="#M6_p2_c101"/>
                   <anchor ana="end"/>
                   <anchor ana="start" corresp="#M6_p2_c102"/>
                   <anchor ana="end"/>

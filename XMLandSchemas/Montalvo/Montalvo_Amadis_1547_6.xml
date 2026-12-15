@@ -153,7 +153,7 @@
                     <cl xml:id="M6_p1_c20">y tomándola por la rienda se fue con ella hablando:</cl>
                     <cl xml:id="M6_p1_c21">diziéndole quién era el cavallero a quien el mandado
                         llevava.</cl>
-                   <!-- page 2 starts here -->
+                    <!-- page 2 starts here -->
                     <cl xml:id="M6_p2_c22">
                         <milestone unit="said" resp="#anon" ana="start"/>Saber lo heis dixo ella: si
                         me vengáis: y dígovos que es él tal que avrá mucha cuita quando mi deshonrra
@@ -309,9 +309,19 @@
                     <cl xml:id="M6_p2_c98">y entrose en un gran palacio:</cl>
                     <cl xml:id="M6_p2_c99">y dixo.</cl>
                     <cl xml:id="M6_p2_c100">
-                        <milestone unit="said" resp="#anon" ana="start"/>Vos cavallero atendedme: y
-                        no huyáis: que en ninguna parte me podréis guarecer<milestone unit="said"
-                            ana="end"/>. </cl>
+                        <floatingText xml:id="M6_ft1">
+                            <body>
+                                <!-- Spanish floating text corresponding to the phrase in the English text - CRO -->
+                                <p>
+                                    <seg xml:id="M6_p2_c100.1">Ay cavallero malandante:</seg>
+                                </p>
+                            </body>
+                        </floatingText>
+                        <seg xml:id="M6_p2_c100.2">
+                            <milestone unit="said" resp="#anon" ana="start"/>y no huyáis: que en
+                            ninguna parte me podréis guarecer<milestone unit="said" ana="end"/>.
+                        </seg>
+                    </cl>
                     <cl xml:id="M6_p2_c101">
                         <milestone unit="said" resp="#Amadis" ana="start"/>Yo vos digo<milestone
                             unit="said" ana="end"/> dixo el <persName ref="#Amadis">Donzel del
@@ -514,7 +524,7 @@
                     <cl xml:id="M6_p3_c197"><milestone unit="said" resp="#anon" ana="start"/>que en
                         esta mi casa vos curara una donzella mi sobrina mejor que otra que en esta
                         tierra aya<milestone unit="said" ana="end"/>.</cl>
-                   <!-- page 4 starts -->
+                    <!-- page 4 starts -->
                     <cl xml:id="M6_p4_c198">Entonces descavalgaron:</cl>
                     <cl xml:id="M6_p4_c199">y fueron entrar en la torre y el cavallero le dixo.</cl>
                     <cl xml:id="M6_p4_c200"><milestone unit="said" resp="#anon" ana="start"/>Ay
