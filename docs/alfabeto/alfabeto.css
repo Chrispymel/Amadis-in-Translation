@@ -1,143 +1,34 @@
-body {
-    color: #464646;
-    font-family: 'proxima-nova', Helvetica, Arial, sans-serief;
-    font-size: 14px;
-    margin: 0 auto 0;
-    line-height: 1.5em;
-    background: #f0f0f0;
+body
+{
+    font-family: Georgia, serief;
+    background-color: #f5f1e9;
+    color: #29251f;
+    margin: 0;
+    padding: 0;
 }
 
-
-header {
-    background: linear-gradient(
-        135deg,
-        #e8dcc0,
-        #f8f1e3,
-        #dfcfad
-    );
+nav
+{
+    background-color: #29251f;
+    padding: 18px;
     text-align: center;
-    padding: 65px 20px;
-    border-bottom: 4px double #9b7845;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
 }
-
-h1 {
-    color: #344638;
-    font-size: 42px;
-    letter-spacing: 2px;
-    margin-bottom: 15px;
+nav a
+{
+    color: #f5f1e9;
+    text-decoration: none;
+    margin: 12px;
 }
-
-header p {
-    font-size: 17px;
-    font-style: italic;
-    color: #80663e;
+nav a:hover{
+    color: #c9a66b;
 }
-
-
-h2 {
-    text-align: center;
-    color: #40533d;
-    font-size: 28px;
-    margin-top: 45px;
-    margin-bottom: 25px;
-}
-
-
-main {
-    max-width: 1150px;
-    margin: 40px auto;
-    padding: 20px;
-}
-
-
-table {
-    width: 100%;
-    border-collapse: collapse;
-    background-color: #fffaf0;
-    box-shadow: 0 5px 18px rgba(0,0,0,0.10);
-    border: 1px solid #c5ad80;
-}
-
-th {
-    background-color: #40533d;
-    color: #f8edda;
-    padding: 20px;
-    font-size: 17px;
-    letter-spacing: 1px;
-}
-
-td {
-    padding: 20px;
-    text-align: center;
-    border-bottom: 1px solid #ddcfb5;
-    font-size: 17px;
-}
-
-
-tr:nth-child(even) {
-    background-color: #eee5d3;
-}
-
-
-tbody tr {
-    transition: background-color 0.3s ease;
-}
-
-tbody tr:hover {
-    background-color: #d9c8a6;
-}
-
-
-td:nth-child(2) {
-    font-size: 32px;
-    font-weight: bold;
-    color: #344638;
-}
-
-
-td img {
-    max-width: 115px;
-    max-height: 115px;
-    object-fit: contain;
-    transition: transform 0.3s ease;
-}
-
-td img:hover {
-    transform: scale(1.2);
-}
-
-
-footer {
-    text-align: center;
+main
+{
+    max-width: 1000px;
+    margin: auto;
     padding: 30px;
-    margin-top: 50px;
-    background-color: #344638;
-    color: #f8edda;
-    border-top: 4px double #b99a62;
 }
-
-
-@media (max-width: 700px) {
-    h1 {
-        font-size: 30px;
-    }
-
-    td, th {
-        padding: 10px 5px;
-        font-size: 14px;
-    }
-
-    td:nth-child(2) {
-        font-size: 23px;
-    }
-
-    td img {
-        max-width: 70px;
-    }
-
-    main {
-        padding: 10px;
-        overflow-x: auto;
-    }
+h1, h2
+{
+    font-family: Georgia, serief;
 }
