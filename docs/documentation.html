@@ -1,0 +1,123 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xmlns="http://www.w3.org/1999/xhtml">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <meta name="keywords"
+            content="Amadis of Gaule, Amadís de Gaula, Garci Rodríguez de Montalvo, Robert Southey, TEI, Text Encoding Initiative, romance of chivalry, libro de caballerías, libro de caballer" />
+        <title>Digital Amadis</title>
+        <link rel="stylesheet" type="text/css" href="amadis.css" />
+        
+    </head>
+    <body>
+        <div id="title">
+            <h1>Amadis in Translation</h1>
+        </div>
+        <hr/>
+        <div id="menu">
+            <h2><a href="alfabeto/index.html" target="blank">Alfabeto</a> | <a href="documentation.html" target="blank">Documentation</a> | <a href="rv/rv0.html" target="blank">Chapter 0</a> | <a href="rv/rv1.html" target="blank">Chapter 1</a> | <a href="rv/rv2.html" target="blank">Chapter 2</a> | <a href="rv/rv5.html" target="blank">Chapter 5</a> | <a href="rv/rv6.html" target="blank">Chapter 6</a> | </h2>
+        </div>
+        <hr/>
+        <section>
+            <h2>Colin's and Team Amadis 2015 Encoding Approach: XML and TEI</h2>
+            
+            <p>
+                XML provides the structure for representing the
+                original texts and their metadata. TEI guidelines were used to identify
+                and categorize important features within the texts.
+            </p>
+            
+            <p>
+                Elements such as
+                <code>&lt;persName&gt;</code>,
+                <code>&lt;placeName&gt;</code>,
+                <code>&lt;div&gt;</code>,
+                <code>&lt;head&gt;</code>, and
+                <code>&lt;milestone&gt;</code>
+                help organize the text and identify people, places,
+                chapters, headings, and dialogue.
+            </p>
+            
+            <p>
+                I copied how Team Amadis 2015 used XML identifiers and references to connect
+                corresponding passages between Montalvo's Spanish
+                text and Southey's English translation. For example,
+                <code>xml:id</code> and
+                <code>corresp</code> allow us to identify and align
+                individual textual passages.
+            </p>
+            <p>
+                I also had a unique appraoch to <code>&lt;floatingText&gt;</code>
+                
+                </p>
+            <img src="docs/images/floatingText.png" alt="floatingtext_southey7" style="display: block; margin: 0 auto;"></img>
+            <p>
+               Southey on occasion would use an "<strong>*</strong>" to further describe something in book, but separate from his translation. 
+                In this case, he simply said the phrase "Ay Cavallero Malandante" was <i>untranslatable</i>. <code>&lt;floatingText&gt;</code> allowed
+                me to use spanish side-by-side with the english without interrupting the clause pattern. This is also why I used segments of 100.1 and 100.2.
+            </p>
+            <p>
+                <a href="../XMLandSchemas/Montalvo/">
+                    Explore Montalvo XML files
+                </a>
+                |
+                <a href="../XMLandSchemas/Southey/">
+                    Explore Southey XML files
+                </a>
+            </p>
+        </section>
+        <section>
+            <h2>Colin's and Team Amadis 2015 Encoding Approach: Relax NG (.rnc)</h2>
+            
+            <p>
+                Relax NG provides a set of structural rules that
+                determine whether our XML follows the expected
+                organization. While I did not do much in terms of schema work because 
+                we were handed over schema from the previous project, I was in charge of adding 
+                new XML ID's like character and place names in <a href="../XMLandSchemas/SI-Amadis.xml">
+                    SI-Amadis.xml
+                </a>
+            </p>
+            <p>
+                <a href="../XMLandSchemas/">
+                    Explore our XML schemas
+                </a>
+            </p>
+        </section>
+        <!--Logan this section is for you to put how you did alphabeto and your CSS styling - cro--> 
+        <section>
+            <h2>Logan's Encoding Approach: Alphabeto</h2>
+            
+            <p>
+                blah blah blah
+                <!--put your link to alphabeto here-->
+                
+            </p>
+            <p>
+                <a href="../XMLandSchemas/">
+                    Explore our XML schemas
+                </a>
+            </p>
+            
+        </section>
+        <section>
+            <h2>Logan's Encoding Approach: CSS</h2>
+            
+            <p>
+                blah blah blah
+                <!--put your link to alphabeto here-->
+                
+            </p>
+            <p>
+                <a href="../XMLandSchemas/">
+                    Explore our CSS
+                </a>
+            </p>
+            
+        </section>
+        
+        <footer>
+            <a href="https://github.com/Chrispymel/Amadis-in-Translation">GitHub</a>
+        </footer>
+    </body>
+</html>
