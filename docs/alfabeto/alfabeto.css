@@ -32,3 +32,16 @@ h1, h2
 {
     font-family: Georgia, serief;
 }
+.readme-button 
+{
+    display: inline-block;
+    padding: 12px 20px;
+    background-color: #29251f;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+.readme-button
+{
+    background-color: #806443;
+}
