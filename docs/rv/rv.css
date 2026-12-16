@@ -16,15 +16,18 @@ h1 {
     margin-bottom: 10px;
     border-bottom: 1px solid #ccc;
 }
+
 .locus-id {
-    color:maroon;
-    font-size:smaller;
-    padding-right:1em;
+    color: maroon;
+    font-size: smaller;
+    padding-right: 1em;
 }
-.montalvoText {
-     font-weight:500;
-    font-size:larger;
-    padding:1em;
+
+.montalvoText,
+.southeyText {
+    font-weight: 500;
+    font-size: larger;
+    padding: 1em;
 }
 
 .dialogue {
@@ -38,11 +41,37 @@ h1 {
 }
 
 .argument {
-     border-style: double; 
-     border-color:maroon;
-     padding:1em;
+    border-style: double;
+    border-color: maroon;
+    padding: 1em;
 }
+
 .unmarked {
-    background-color:#D6D6D6;
-    padding:1em;
+    background-color: #D6D6D6;
+    padding: 1em;
+}
+
+/*for the reverse */
+.southey-reference {
+    display: block;
+    padding: 0.5em;
+}
+
+.montalvo-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+.montalvo-link:hover {
+    cursor: pointer;
+    text-decoration: underline;
+}
+/*When southey omits something  -cro */
+/*SAME CSS AS <MILESTONE> */
+.omission {
+    display: block;
+    background-color: #f4cccc;
+    margin-bottom: 5px;
+    border-left: 4px solid #d99;
+    min-height: 1.5em;
 }

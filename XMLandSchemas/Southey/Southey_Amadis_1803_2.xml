@@ -27,7 +27,10 @@
    <text>
       <body>
          <div type="chapter" xml:id="S2">
-            <head>Chapter 2. <locus from="9" to="16"/></head>
+            <head>Chapter 2 <locus from="9" to="16"/></head>
+            <argument><p>
+                  Red Background = Omitted by Southey
+            </p></argument>
             <p>
                <s>
                   <anchor ana="start" type="add"/>At night<anchor

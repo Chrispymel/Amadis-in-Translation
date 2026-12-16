@@ -26,13 +26,15 @@
    <text>
       <body>
          <div type="chapter" xml:id="S6">
-            <head>Chapter 6. <locus from="52" to="59"/>
+            <head>Chapter 6 <locus from="52" to="59"/>
             </head>
+            <argument><p>
+                  Red Background = Omitted by Southey
+            </p></argument>
             <p>
                <!--PAGE 52-->
                <s>
-                  <anchor ana="start" type="add"/>Then<anchor ana="end"/>
-                  <anchor ana="start" corresp="#M5_p1_c1"/>the Child of the Sea gave his shield and
+                  <anchor ana="start" corresp="#M5_p1_c1"/>Then the Child of the Sea gave his shield and
                   helmet to <persName ref="#Gandalin">Gandalin</persName>,<anchor ana="end"/>
                   <anchor ana="start" corresp="#M5_p1_c2"/>and proceeded<anchor ana="end"/>. </s>
                <s>

@@ -25,8 +25,11 @@
    <text>
       <body>
          <div type="chapter" xml:id="S3">
-            <head>Chapter 3. <locus from="17" to="29"/>
+            <head>Chapter 3 <locus from="17" to="29"/>
             </head>
+            <argument><p>
+                  Red Background = Omitted by Southey
+            </p></argument>
             <p><s><anchor ana="start" corresp="#M2_p1_c1"/><persName ref="#Perion">King
                      Perion</persName> having departed from<anchor ana="end"/><anchor ana="start"
                      type="add"/><placeName ref="#Alima">Alima</placeName><anchor ana="end"/>
