@@ -62,6 +62,27 @@ tbody tr:nth-child(even)
 {
     background: #faf8f4;
 }
+.letter-table {
+    border-collapse: collapse;
+    width: 100%;
+}
+.letter-table td
+{
+    text-align: center;
+    vertical-align: top;
+    padding: 12px;
+    width: 25%;
+}
+.letter-table img
+{
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+.letter-table p {
+    margin-top: 5px;
+    font-size: 14px;
+}
 @media (max-width: 650px)
 {
     body
