@@ -1,47 +1,11 @@
 body
 {
-    font-family: Georgia, serief;
-    background-color: #f5f1e9;
-    color: #29251f;
-    margin: 0;
-    padding: 0;
-}
-
-nav
-{
-    background-color: #29251f;
-    padding: 18px;
-    text-align: center;
-}
-nav a
-{
-    color: #f5f1e9;
-    text-decoration: none;
-    margin: 12px;
-}
-nav a:hover{
-    color: #c9a66b;
-}
-main
-{
-    max-width: 1000px;
-    margin: auto;
+    background-color: #ffffff;
     padding: 30px;
 }
-h1, h2
+#readme
 {
-    font-family: Georgia, serief;
-}
-.readme-button 
-{
-    display: inline-block;
-    padding: 12px 20px;
-    background-color: #29251f;
-    color: white;
-    text-decoration: none;
-    border-radius: 6px;
-}
-.readme-button
-{
-    background-color: #806443;
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px;
 }
